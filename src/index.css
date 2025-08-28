@@ -1,0 +1,97 @@
+/* --- Modern UI Overrides --- */
+body {
+  background: #f9fafb;
+  font-family: "Inter", sans-serif;
+  color: #111827;
+}
+
+/* Cards */
+.modern-card {
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  background: #ffffff;
+}
+
+/* Inputs */
+.modern-input {
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  padding: 10px 14px;
+  font-size: 15px;
+}
+.modern-input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.2);
+}
+
+/* Table */
+.modern-table thead {
+  background: #f3f4f6;
+}
+.modern-table th {
+  font-weight: 600;
+  color: #374151;
+  border: none;
+}
+.modern-table td {
+  border-color: #f3f4f6;
+  font-size: 14px;
+}
+
+/* Buttons */
+.modern-btn-primary {
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  transition: all 0.2s;
+}
+.modern-btn-primary:hover {
+  background: #4f46e5;
+}
+
+.modern-btn-success {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+.modern-btn-success:hover {
+  background: #059669;
+}
+
+.modern-btn-warning {
+  background: #f59e0b;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+.modern-btn-warning:hover {
+  background: #d97706;
+}
+
+.modern-btn-danger {
+  background: #ef4444;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+}
+.modern-btn-danger:hover {
+  background: #dc2626;
+}
+
+.modern-btn-secondary {
+  background: #e5e7eb;
+  color: #374151;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+.modern-btn-secondary:hover {
+  background: #d1d5db;
+}
